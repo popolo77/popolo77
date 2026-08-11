@@ -15,8 +15,8 @@
 
 ### 🚀 Sobre mí
 
-- 🐍 **Desarrollo:** Lógica y proyectos en **Python**, **Java** y **C#**.
-- 🗄️ **Bases de Datos:** Diseño y consultas con **SQL**.
+- 🐍 **Lenguajes:** Desarrollo y lógica con **Python**, **Java** y **C#**.
+- 🗄️ **Bases de Datos:** Modelado y consultas con **SQL**.
 - 🎓 **Formación:** Estudiante de la Tecnicatura Universitaria en Programación (UTN).
 - 🛠️ **Enfoque:** Arquitectura de software, resolución de algoritmos y desarrollo de proyectos integradores.
 
@@ -36,7 +36,7 @@
 
 ---
 
-### 🎬 Mis Trabajos Prácticos Integradores (TPIs) & Portfolio
+### 🎬 Trabajos Prácticos Integradores (TPIs) & Proyectos
 
 <table>
   <tr>
@@ -47,7 +47,7 @@
       <br />
       <b>📌 TPI Programación 1: Gestión de Países</b>
       <br />
-      <sub>Sistema en Python para procesamiento y gestión de datos de países.</sub>
+      <sub>Sistema en Python para procesamiento, ordenamiento y gestión de datos de países.</sub>
       <br /><br />
       <a href="https://github.com/popolo77/tpi-programacion1-paises">
         <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -60,7 +60,7 @@
       <br />
       <b>📌 TPI Organización: Bot de Vacaciones</b>
       <br />
-      <sub>Bot simulado en Python para la gestión y solicitud automatizada de vacaciones.</sub>
+      <sub>Bot simulado en Python para la gestión y solicitud automatizada de vacaciones empresariales.</sub>
       <br /><br />
       <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
         <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -73,9 +73,9 @@
         <img src="https://placehold.co/600x340/1e1e2e/ffffff?text=TP+Analisis+de+Ventas%0AGit+%2B+Jira&font=playfair" width="100%" alt="Análisis Ventas" />
       </a>
       <br />
-      <b>📌 TP Análisis de Ventas</b>
+      <b>📌 TP Análisis de Ventas Empresariales</b>
       <br />
-      <sub>Gestión colaborativa con Git y Jira para el análisis de ventas empresariales.</sub>
+      <sub>Gestión colaborativa del flujo de desarrollo utilizando Git, GitHub y seguimiento en Jira.</sub>
       <br /><br />
       <a href="https://github.com/popolo77/analisis-ventas-empresa">
         <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -88,7 +88,7 @@
       <br />
       <b>📌 Tecnicatura en Programación UTN</b>
       <br />
-      <sub>Repositorio centralizado con resoluciones, contenidos y plan de estudios.</sub>
+      <sub>Repositorio centralizado con el plan de estudios oficial, trabajos prácticos y resoluciones.</sub>
       <br /><br />
       <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
         <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -96,6 +96,16 @@
     </td>
   </tr>
 </table>
+
+---
+
+### 📚 Repositorios de Estudio & Formación Continua
+
+* **[Tecnicatura-Programacion-UTN](https://github.com/popolo77/Tecnicatura-Programacion-UTN)** — Hub principal del plan de estudios (Ord. 2067), guías y proyectos universitarios.
+* **[Curso-python-nivel1-maxiprograma](https://github.com/popolo77/Curso-python-nivel1-maxiprograma)** — Ejercicios de lógica elemental, condicionales, bucles y algoritmos fundamentales en Python.
+* **[Curso-de-Linux-Bash-Terminal-Scripting](https://github.com/popolo77/Curso-de-Linux-Bash-Terminal-Scripting)** — Comandos de terminal Unix, administración de entornos y scripts de automatización en Bash.
+* **[materia-1-git-github-terminal-ia](https://github.com/popolo77/materia-1-git-github-terminal-ia)** — Prácticas avanzadas de control de versiones con Git, GitHub workflows y uso de terminal.
+* **[Curso-Frontend](https://github.com/popolo77/Curso-Frontend)** — Maquetado estructurado y fundamentos de desarrollo web.
 
 ---
 
