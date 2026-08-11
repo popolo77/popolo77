@@ -43,13 +43,15 @@
   <tr>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/tpi-programacion1-paises">
-        <img src="https://img.shields.io/badge/▶_VER_DEMO-TPI_PAÍSES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="hqdefault (1).webp" width="100%" style="border-radius: 6px;" />
+        <br /><br />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
     <td width="65%" valign="top">
       <b>📌 TPI Programación 1: Gestión de Países</b><br />
-      <sub><b>Tech Stack:</b> Python · Manipulación de Archivos · Algoritmos de Búsqueda</sub>
-      <p>Sistema para procesamiento, filtrado, ordenamiento y gestión de datos estadísticos de países.</p>
+      <sub><b>Tech Stack:</b> Python · Manipulación de Archivos · Algoritmos</sub>
+      <p>Sistema desarrollado en Python para el procesamiento, filtrado, ordenamiento y gestión de datos estadísticos sobre países.</p>
       <a href="https://github.com/popolo77/tpi-programacion1-paises">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
@@ -60,7 +62,9 @@
   <tr>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
-        <img src="https://img.shields.io/badge/▶_VER_DEMO-BOT_VACACIONES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="hqdefault (2).webp" width="100%" style="border-radius: 6px;" />
+        <br /><br />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
     <td width="65%" valign="top">
@@ -77,12 +81,14 @@
   <tr>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/analisis-ventas-empresa">
-        <img src="https://img.shields.io/badge/▶_VER_DEMO-ANÁLISIS_VENTAS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+        <img src="mqdefault_6s.webp" width="100%" style="border-radius: 6px;" />
+        <br /><br />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
     <td width="65%" valign="top">
       <b>📌 TP Análisis de Ventas Empresariales</b><br />
-      <sub><b>Tech Stack:</b> Git Flow · Jira · SQL · Análisis de Datos</sub>
+      <sub><b>Tech Stack:</b> Git Flow · Jira · SQL · Documentación</sub>
       <p>Gestión colaborativa del flujo de desarrollo, gestión de tareas en Jira y control de versiones profesional.</p>
       <a href="https://github.com/popolo77/analisis-ventas-empresa">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
@@ -94,13 +100,15 @@
   <tr>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
-        <img src="https://img.shields.io/badge/▶_VER_DEMO-TECNICATURA_UTN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="hqdefault (3).webp" width="100%" style="border-radius: 6px;" />
+        <br /><br />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
     <td width="65%" valign="top">
       <b>📌 Tecnicatura en Programación UTN</b><br />
-      <sub><b>Tech Stack:</b> Python · Java · C# · SQL</sub>
-      <p>Hub central con resoluciones de guías prácticas, algoritmos y contenidos del plan universitario.</p>
+      <sub><b>Tech Stack:</b> Python · Linux · Bash · Redes</sub>
+      <p>Repositorio central con resoluciones de guías prácticas, comandos Unix/Linux, algoritmos y contenidos universitarios.</p>
       <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
