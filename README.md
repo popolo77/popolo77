@@ -2,22 +2,22 @@
   <!-- Banner principal -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=¡Hola,%20soy%20Mariano!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-  <h3>💻 Desarrollador de Software & Apasionado por Python</h3>
+  <h3>💻 Estudiante de Programación UTN | Python · Git · GitHub · Datos · Sistemas</h3>
 
-  <!-- Badges de redes sociales -->
-  <a href="https://github.com/popolo77">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <p>
+    <a href="https://github.com/popolo77">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  </p>
 </div>
 
 ---
 
 ### 🚀 Sobre mí
 
-- 🐍 **Enfoque principal:** Desarrollo y lógica con **Python**.
+- 🐍 **Especialidad:** Desarrollo de software y lógica con **Python**.
 - 🎓 **Formación:** Estudiante de la Tecnicatura Universitaria en Programación (UTN).
-- 🛠️ **En constante aprendizaje:** Explorando arquitectura de software, bases de datos y desarrollo web.
-- 🎯 **Objetivo:** Construir aplicaciones eficientes, limpias y escalables.
+- 🛠️ **Enfoque:** Arquitectura de software, análisis de datos y desarrollo de proyectos integradores.
 
 ---
 
@@ -33,16 +33,67 @@
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 🎬 Mis Trabajos Prácticos Integradores (TPIs) & Portfolio
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=popolo77&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=popolo77&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/popolo77/tpi-programacion1-paises">
+        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" width="100%" alt="Explicación TPI Países" />
+      </a>
+      <br />
+      <b>📌 TPI Programación 1: Gestión de Países</b>
+      <br />
+      <sub>Sistema en Python para procesamiento y gestión de datos de países.</sub>
+      <br /><br />
+      <a href="https://github.com/popolo77/tpi-programacion1-paises">
+        <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
+        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" width="100%" alt="Explicación Bot Vacaciones" />
+      </a>
+      <br />
+      <b>📌 TPI Organización: Bot de Vacaciones</b>
+      <br />
+      <sub>Bot simulado en Python para la gestión y solicitud automatizada de vacaciones.</sub>
+      <br /><br />
+      <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
+        <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/popolo77/analisis-ventas-empresa">
+        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" width="100%" alt="Explicación Análisis Ventas" />
+      </a>
+      <br />
+      <b>📌 TP Análisis de Ventas</b>
+      <br />
+      <sub>Gestión colaborativa con Git y Jira para el análisis de ventas empresariales.</sub>
+      <br /><br />
+      <a href="https://github.com/popolo77/analisis-ventas-empresa">
+        <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
+        <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" width="100%" alt="Explicación Tecnicatura UTN" />
+      </a>
+      <br />
+      <b>📌 Tecnicatura en Programación UTN</b>
+      <br />
+      <sub>Repositorio centralizado con resoluciones, contenidos y plan de estudios.</sub>
+      <br /><br />
+      <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
+        <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=popolo77&theme=tokyonight&hide_border=true" width="98%" />
-</p>
 ---
 
 <div align="center">
