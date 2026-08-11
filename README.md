@@ -15,10 +15,10 @@
 
 ### 🚀 Sobre mí
 
-- 🐍 **Lenguajes:** Desarrollo y lógica con **Python**, **Java** y **C#**.
-- 🗄️ **Bases de Datos:** Modelado y consultas con **SQL**.
+- 🐍 **Backend & Lógica:** Desarrollo estructurado y POO con **Python**, **Java** y **C#**.
+- 🗄️ **Bases de Datos:** Modelado relacional y consultas avanzadas con **SQL**.
 - 🎓 **Formación:** Estudiante de la Tecnicatura Universitaria en Programación (UTN).
-- 🛠️ **Enfoque:** Arquitectura de software, resolución de algoritmos y desarrollo de proyectos integradores.
+- 🛠️ **Enfoque:** Arquitectura limpia, resolución de algoritmos y trabajo colaborativo con Git Flow.
 
 ---
 
@@ -36,20 +36,20 @@
 
 ---
 
-### 🎬 Trabajos Prácticos Integradores (TPIs) & Proyectos
+### 🎬 Trabajos Prácticos Integradores (TPIs) & Showcase
 
 <table>
   <!-- Proyecto 1 -->
   <tr>
-    <td width="40%" align="center" valign="middle">
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/tpi-programacion1-paises">
-        <img src="https://img.shields.io/badge/▶_VER_VIDEO-TPI_PAÍSES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-TPI_PAÍSES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
-    <td width="60%" valign="top">
-      <h4>📌 TPI Programación 1: Gestión de Países</h4>
-      <p><b>Duración aprox.:</b> 15:00 min | <b>Tecnología:</b> Python</p>
-      <p>Sistema en Python para procesamiento, filtrado, ordenamiento y gestión de datos estadísticos sobre países.</p>
+    <td width="65%" valign="top">
+      <b>📌 TPI Programación 1: Gestión de Países</b><br />
+      <sub><b>Tech Stack:</b> Python · Manipulación de Archivos · Algoritmos de Búsqueda</sub>
+      <p>Sistema para procesamiento, filtrado, ordenamiento y gestión de datos estadísticos de países.</p>
       <a href="https://github.com/popolo77/tpi-programacion1-paises">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
@@ -58,14 +58,14 @@
 
   <!-- Proyecto 2 -->
   <tr>
-    <td width="40%" align="center" valign="middle">
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
-        <img src="https://img.shields.io/badge/▶_VER_VIDEO-BOT_VACACIONES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-BOT_VACACIONES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
-    <td width="60%" valign="top">
-      <h4>📌 TPI Organización: Bot de Vacaciones</h4>
-      <p><b>Duración aprox.:</b> 12:30 min | <b>Tecnología:</b> Python</p>
+    <td width="65%" valign="top">
+      <b>📌 TPI Organización: Bot de Vacaciones</b><br />
+      <sub><b>Tech Stack:</b> Python · Lógica de Negocio · Automatización</sub>
       <p>Bot simulado para la gestión, flujo de aprobación y solicitud automatizada de vacaciones en entornos corporativos.</p>
       <a href="https://github.com/popolo77/tpi-organizacion-bot-vacaciones">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
@@ -75,15 +75,15 @@
 
   <!-- Proyecto 3 -->
   <tr>
-    <td width="40%" align="center" valign="middle">
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/analisis-ventas-empresa">
-        <img src="https://img.shields.io/badge/▶_VER_VIDEO-ANÁLISIS_VENTAS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-ANÁLISIS_VENTAS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
       </a>
     </td>
-    <td width="60%" valign="top">
-      <h4>📌 TP Análisis de Ventas Empresariales</h4>
-      <p><b>Duración aprox.:</b> 18:45 min | <b>Tecnologías:</b> Git · Jira · SQL</p>
-      <p>Gestión colaborativa del flujo de desarrollo, gestión de tareas en Jira y control de versiones con Git/GitHub.</p>
+    <td width="65%" valign="top">
+      <b>📌 TP Análisis de Ventas Empresariales</b><br />
+      <sub><b>Tech Stack:</b> Git Flow · Jira · SQL · Análisis de Datos</sub>
+      <p>Gestión colaborativa del flujo de desarrollo, gestión de tareas en Jira y control de versiones profesional.</p>
       <a href="https://github.com/popolo77/analisis-ventas-empresa">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
@@ -92,15 +92,15 @@
 
   <!-- Proyecto 4 -->
   <tr>
-    <td width="40%" align="center" valign="middle">
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
-        <img src="https://img.shields.io/badge/▶_VER_VIDEO-TECNICATURA_UTN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
+        <img src="https://img.shields.io/badge/▶_VER_DEMO-TECNICATURA_UTN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" />
       </a>
     </td>
-    <td width="60%" valign="top">
-      <h4>📌 Tecnicatura en Programación UTN</h4>
-      <p><b>Duración aprox.:</b> 10:00 min | <b>Tecnologías:</b> Python · Java · C# · SQL</p>
-      <p>Repositorio central con resoluciones de guías prácticas, algoritmos y contenidos del plan universitario.</p>
+    <td width="65%" valign="top">
+      <b>📌 Tecnicatura en Programación UTN</b><br />
+      <sub><b>Tech Stack:</b> Python · Java · C# · SQL</sub>
+      <p>Hub central con resoluciones de guías prácticas, algoritmos y contenidos del plan universitario.</p>
       <a href="https://github.com/popolo77/Tecnicatura-Programacion-UTN">
         <img src="https://img.shields.io/badge/Ver_Código_en_GitHub-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
